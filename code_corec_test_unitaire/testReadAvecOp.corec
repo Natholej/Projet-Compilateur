@@ -1,0 +1,23 @@
+prog TestAssignEtOp {
+
+  // Programme principal
+  def Main {
+      Loc: N
+      Dom:
+      Rec: {
+        printstr("Entrez un nombre");
+        read(N);
+        N = N+5;
+        print(N);
+        N = (N-1)*2;
+        print(N)
+      }
+  }
+}
+
+/*
+Résultat avec N=4 :
+4
+9
+16
+*/

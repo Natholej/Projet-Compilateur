@@ -1,0 +1,30 @@
+prog SumArray {
+
+  def Inita { [in: NI,NK; out: NI,NK]
+    Dom: i in [0..2], j in [0..2]
+    Rec: {
+      NI = NI + 1
+    }
+  }
+
+  // Programme principal
+  def Main {
+      Loc: N, (a,4,3), NI, NK
+      Dom: i in [0..1]
+      Rec: {
+        Inita();
+        print(NI);
+        print(NK)
+      }
+  }
+}
+
+/*
+
+9
+0
+18
+0
+
+*/
+

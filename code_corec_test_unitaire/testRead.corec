@@ -1,0 +1,36 @@
+prog TestAssignEtOp {
+
+  // Programme principal
+  def Main {
+      Loc: N
+      Dom: i in [0..0]
+      Rec: {
+        printstr("Entrez un nombre");
+        read(N);
+        print(N)
+      }
+  }
+}
+
+/*
+31.1
+204.34999
+31.100006
+4.442858
+111.07146
+405
+4
+8
+1608
+1237
+31.1
+204.34999
+31.100006
+4.442858
+111.07146
+405
+4
+8
+1608
+1237
+*/

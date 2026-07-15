@@ -1,0 +1,13 @@
+prog SumArray {
+
+  // Programme principal
+  def Main {
+      Loc: N, (a,4,3,5)
+      Dom: i in [0..2], j in [0..2], k in [0..3]
+      Rec: {
+        a[i,j,k] = 4;
+        a[2,3,2] = 1+2;
+        print(a)
+      }
+  }
+}

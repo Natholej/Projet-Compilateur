@@ -1,0 +1,12 @@
+prog TestOpTer {
+
+  // Programme principal
+  def Main {
+      Loc: N, (path,2)
+      Dom: i in [0..2]
+      Rec: {
+        i%2==0?N=999:;
+        print(N)
+      }
+  }
+}
